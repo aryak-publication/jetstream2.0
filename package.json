@@ -1,0 +1,9 @@
+{
+  "name": "jetstream",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Jetstream local-first search application",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

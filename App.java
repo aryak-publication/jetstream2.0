@@ -1,0 +1,1 @@
+package com.jetstream; public class App { public static void main(String[] args){ System.out.println("Jetstream Java service integration point"); } }

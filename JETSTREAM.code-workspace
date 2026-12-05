@@ -1,0 +1,22 @@
+{
+  "folders": [
+    {
+      "path": "app"
+    },
+    {
+      "path": "desktop/csharp"
+    },
+    {
+      "path": "engine/cpp"
+    },
+    {
+      "path": "system/c"
+    },
+    {
+      "path": "services/java"
+    },
+    {
+      "path": "intelligence/python"
+    }
+  ]
+}
